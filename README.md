@@ -7,7 +7,7 @@ It is the dictionary of **CROS – Curretore Regionale Ortogràficu Sardu** 2.0,
 the spell checker of the Autonomous Region of Sardinia, with corrections
 (version 2.0.2).
 
-*[In italiano più sotto.](#in-italiano)*
+*[In sardu prus in bassu.](#in-sardu)*
 
 ## Files
 
@@ -90,49 +90,55 @@ version.
 Original CROS 2.0:
 [extensions.openoffice.org](https://extensions.openoffice.org/en/node/19481).
 
-## In italiano
+## In sardu
 
-Dizionario ortografico sardo per Hunspell, nella norma LSC (*Limba Sarda
-Comuna*). È il dizionario del **CROS 2.0 – Curretore Regionale Ortogràficu
-Sardu** della Regione Autònoma de Sardigna, con alcune correzioni (versione
-2.0.2).
+Ditzionàriu ortogràficu sardu pro Hunspell, in sa norma LSC (*Limba Sarda
+Comuna*). Est su ditzionàriu de su **CROS 2.0 – Curretore Regionale Ortogràficu
+Sardu** de sa Regione Autònoma de Sardigna, cun unas cantas curretziones
+(versione 2.0.2).
 
-- `sc_IT.dic`: 42.899 voci, con le sigle delle desinenze e la categoria
-  grammaticale.
-- `sc_IT.aff`: 26 classi di affissi con 1.060 regole per plurali, femminili,
-  diminutivi, coniugazioni e pronomi enclitici.
+- `sc_IT.dic`: 42.899 intradas, cun sas siglas de sas desinèntzias e sa
+  categoria grammaticale.
+- `sc_IT.aff`: 26 classes de afissos cun 1.060 règulas pro plurales, feminiles,
+  diminutivos, coniugatziones e pronùmenes enclìticos.
 
-Entrambi i file sono in UTF-8. Sillabazione e sinonimi del CROS non sono qui:
-su Ubuntu si installano con i pacchetti `hyphen-sc` e `mythes-sc` del PPA.
+Totu sos duos archìvios sunt in UTF-8. Sa divisione in sìllabas e sos sinònimos de
+su CROS non sunt inoghe: in Ubuntu s'installant cun sos pachetes `hyphen-sc` e
+`mythes-sc` de su PPA.
 
-**Differenze dal CROS 2.0**
+**Diferèntzias cun su CROS 2.0**
 
-- `sc_IT.aff`: le desinenze dei verbi erano marcate come suffissi derivativi
-  (`ds:`) invece che flessivi (`is:`), e tempo e persona restavano fuori dal
-  campo. La forma base delle parole flesse era sbagliata (*faeddat* dava
-  *faeddaiant* invece di *faeddare*), quindi i sinonimi di LibreOffice non
-  funzionavano con i verbi coniugati. Il controllo ortografico e i
-  suggerimenti non cambiano.
-- `sc_IT.dic`: aggiunti *illudriare* (con *illùdrio*) e *illudriadu*.
+- `sc_IT.aff`: sas desinèntzias de sos verbos fiant marcadas comente sufissos
+  de derivatzione (`ds:`) e non de flessione (`is:`), e su tempus e sa persone
+  abarraiant in foras de su campu. Sa forma de base de sas paràulas cun cussas
+  desinèntzias fiat isballiada (*faeddat* daiat *faeddaiant* imbetzes de
+  *faeddare*), e duncas sos sinònimos de LibreOffice non funtzionaiant cun sos
+  verbos coniugados. Su controllu ortogràficu e sos cussìgios non càmbiant.
+- `sc_IT.dic`: annantas sas paràulas *illudriare* (cun *illùdrio*) e
+  *illudriadu*.
 
-**Uso.** Con Hunspell: `hunspell -d ./sc_IT testo.txt`. Su Ubuntu i pacchetti
-del PPA installano dizionario, sillabazione e sinonimi:
+**Impreu.** Cun Hunspell: `hunspell -d ./sc_IT testu.txt`. In Ubuntu, sos
+pachetes de su PPA installant su ditzionàriu, sa partzidura in sìllabas e sos
+sinònimos:
 
 ```sh
 sudo add-apt-repository ppa:aplicatzionesinsardu/hunspell-sc
 sudo apt install hunspell-sc hyphen-sc mythes-sc
 ```
 
-**Aggiungere o correggere parole.** Ogni riga di `sc_IT.dic` contiene la
-parola, dopo la barra le sigle delle desinenze e poi la categoria
-(`cantare/g po:verbu`). Il modo più sicuro per scegliere le sigle è copiarle
-da una parola che si flette allo stesso modo. Il comando
-`echo "cantare cantat cantende" | hunspell -d ./sc_IT -l` stampa le forme non
-riconosciute: se non stampa nulla, sono tutte giuste.
+**Annànghere o currègere paràulas.** Cada lìnia de `sc_IT.dic` cuntenet sa
+paràula, a pustis de s'istanga sas siglas de sas desinèntzias, e in fines sa
+categoria (`cantare/g po:verbu`). Su modu prus seguru pro isseberare sas siglas
+est a las copiare dae una paràula chi si declinat o si coniugat in sa matessi
+manera. Su cumandu `echo "cantare cantat cantende" | hunspell -d ./sc_IT -l`
+ammustrat sas formas chi non reconnoschet: si no ammustrat nudda, sunt totus
+curretas.
 
-Le parole mancanti o sbagliate si segnalano nelle [issue](../../issues).
+Si mancat una paràula o est isballiada, aberi una
+[sinnalatzione](../../issues).
 
-**Autori e licenza.** Gli autori sono quelli elencati sopra. La licenza è la
-GNU Affero General Public License, versione 3 o successiva, come dicono le
-intestazioni dei due file; il testo completo è in `LICENSE`. Le intestazioni
-chiedono anche di mantenere i nomi degli autori in ogni versione modificata.
+**Autores e litzèntzia.** Sos autores sunt sos chi sunt elencados in subra. Sa
+litzèntzia est sa GNU Affero General Public License, versione 3 o imbeniente,
+comente narant sas intestatziones de sos duos archìvios; su testu intreu est in
+`LICENSE`. Sas intestatziones pedint fintzas de mantènnere sos nùmenes de sos
+autores in cada versione modificada.
