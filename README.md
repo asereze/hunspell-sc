@@ -30,7 +30,7 @@ not here: on Ubuntu they come with the `hyphen-sc` and `mythes-sc` packages
   work with conjugated verbs. Now the rules read like
   `SFX g are at/Y are is:indicativu_presente_3ps`. Spelling and suggestions
   do not change.
-- `sc_IT.dic`: added *illudriare* (with *illùdrio*) and *illudriadu*.
+- `sc_IT.dic`: added *illudriare* (with *illùdrio*) and *illudriadu*., to fix the fact that a version of the word was present as a synonym but not in the dictionary. 
 
 ## Use
 
@@ -115,7 +115,7 @@ su CROS non sunt inoghe: in Ubuntu s'installant cun sos pachetes `hyphen-sc` e
   *faeddare*), e duncas sos sinònimos de LibreOffice non funtzionaiant cun sos
   verbos coniugados. Su controllu ortogràficu e sos cussìgios non càmbiant.
 - `sc_IT.dic`: annantas sas paràulas *illudriare* (cun *illùdrio*) e
-  *illudriadu*.
+  *illudriadu*, pro acontzare unu problema chi bi fiat ca una variante de sa paràula bi fiat in sos sinònimos ma mancaiat in su ditzionàriu.
 
 **Impreu.** Cun Hunspell: `hunspell -d ./sc_IT testu.txt`. In Ubuntu, sos
 pachetes de su PPA installant su ditzionàriu, sa partzidura in sìllabas e sos
